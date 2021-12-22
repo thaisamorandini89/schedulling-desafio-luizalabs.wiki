@@ -30,6 +30,6 @@ A 2º Consulta de envio de comunicação acessar: usando o VERBO http GET e a ur
 Também foi implementada a rota para consultar por id o agendamento para isto basta usar o o VERBO http GET e a url http://localhost:3000/schedullings/:id
 e passar como parametro o id do agendamento
 
-A º Cancelamento de envio de comunicação acessar: usando o VERBO http GET e a url http://localhost:3000/schedullings/:id e passar como parametro o id do agendamento
+A º Cancelamento de envio de comunicação acessar: usando o VERBO http DELETE e a url http://localhost:3000/schedullings/:id e passar como parametro o id do agendamento
 
 
